@@ -1,4 +1,3 @@
-
 // Verificação do veículo
 const formulario = document.getElementById("formulario-inscricao");
 
@@ -57,6 +56,43 @@ if (botaoDetalhes && detalhesEvento) {
             botaoDetalhes.textContent = "Mostrar menos";
         }
 
+    });
+
+}
+
+// Acessibilidade: Tamanho da fonte e Tema (Sol e Lua)
+const btnAumentar = document.getElementById("btn-aumentar");
+const btnDiminuir = document.getElementById("btn-diminuir");
+const btnTema = document.getElementById("btn-tema");
+
+if (btnAumentar && btnDiminuir && btnTema) {
+
+    let tamanhoFonte = 16;
+
+    btnAumentar.addEventListener("click", function() {
+        if (tamanhoFonte < 24) {
+            tamanhoFonte += 2;
+            document.body.style.fontSize = tamanhoFonte + "px";
+        }
+    });
+
+    btnDiminuir.addEventListener("click", function() {
+        if (tamanhoFonte > 12) {
+            tamanhoFonte -= 2;
+            document.body.style.fontSize = tamanhoFonte + "px";
+        }
+    });
+
+    btnTema.addEventListener("click", function() {
+        document.body.classList.toggle("dark-mode");
+       
+        // Acessibilidade
+        // Troca o ícone entre Lua e Sol
+        if (document.body.classList.contains("dark-mode")) {
+            btnTema.textContent = "☀️";
+        } else {
+            btnTema.textContent = "🌙";
+        }
     });
 
 }
