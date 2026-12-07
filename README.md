@@ -26,6 +26,6 @@ Criar uma página simples e organizada para apresentar o evento e facilitar o ac
 - Formulário para verificar os critérios de participação.
 - Layout adaptado para celulares e computadores.
 
-## Desenvolvido para
+## Desenvolvido 
 
 Projeto acadêmico desenvolvido como atividade do curso de Desenvolvimento de Sistemas.
