@@ -326,3 +326,55 @@ footer .nome-rodape {
     border-left: 4px solid #e00000;
     border-radius: 5px;
 }
+
+/* Acessibilidade */
+
+/* Cores Modo Claro */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #1a1a1a;
+  --card-bg: #f4f4f4;
+  --accent-color: #d90429; /* Um vermelho esportivo */
+}
+
+/* Cores Modo Escuro  */
+body.dark-mode {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --card-bg: #1e1e1e;
+  --accent-color: #ff4d6d;
+}
+
+/* Aplicando as variáveis no site */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: 16px; /* Tamanho base */
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilo da barrinha no topo */
+.barra-acessibilidade {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 10px 20px;
+  background-color: var(--card-bg);
+}
+
+.barra-acessibilidade button {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border: 1px solid var(--text-color);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.barra-acessibilidade button:hover {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border-color: var(--accent-color);
+}
