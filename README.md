@@ -30,4 +30,6 @@ Criar uma página simples e organizada para apresentar o evento e facilitar o ac
 
 Projeto acadêmico desenvolvido como atividade do curso de Desenvolvimento de Sistemas.
 
+## Publicação
+
 Site Publicado: https://rodrigues-giovanna.github.io/Velozes-e-Estilosos/index.html
