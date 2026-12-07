@@ -70,30 +70,26 @@ if (btnAumentar && btnDiminuir && btnTema) {
     let tamanhoFonte = 16;
 
     btnAumentar.addEventListener("click", function() {
-        if (tamanhoFonte < 24) {
+        if (tamanhoFonte < 22) {
             tamanhoFonte += 2;
-            document.body.style.fontSize = tamanhoFonte + "px";
+            document.documentElement.style.fontSize = tamanhoFonte + "px";
         }
     });
 
     btnDiminuir.addEventListener("click", function() {
         if (tamanhoFonte > 12) {
             tamanhoFonte -= 2;
-            document.body.style.fontSize = tamanhoFonte + "px";
+            document.documentElement.style.fontSize = tamanhoFonte + "px";
         }
     });
 
     btnTema.addEventListener("click", function() {
-        document.body.classList.toggle("dark-mode");
-       
-        // Acessibilidade
-        // Troca o ícone entre Lua e Sol
-                if (document.body.classList.contains("light-mode")) {
+        document.body.classList.toggle("light-mode");
+
+        if (document.body.classList.contains("light-mode")) {
             btnTema.textContent = "🌙";
         } else {
             btnTema.textContent = "☀️";
-        }
-
         }
     });
 
