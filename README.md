@@ -1,8 +1,8 @@
-# Encontro Velozes e Elegantes
+# Encontro Velozes e Estilosos
 
 ## Sobre o projeto
 
-O Encontro Velozes e Elegantes é um site criado para divulgar um encontro de carros esportivos em Juiz de Fora.
+O Encontro Velozes e Estilosos é um site criado para divulgar um encontro de carros esportivos em Juiz de Fora.
 
 A página apresenta informações sobre o evento, sua programação, o percurso e alguns modelos de carros. Também possui uma área onde os interessados podem preencher seus dados para verificar se o veículo atende aos critérios de participação.
 
@@ -26,6 +26,6 @@ Criar uma página simples e organizada para apresentar o evento e facilitar o ac
 - Formulário para verificar os critérios de participação.
 - Layout adaptado para celulares e computadores.
 
-## Desenvolvido por
+## Desenvolvido para
 
 Projeto acadêmico desenvolvido como atividade do curso de Desenvolvimento de Sistemas.
