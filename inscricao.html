@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Encontro Velozes e Elegantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header id="topo">
+        <h1>Inscrição de veículos</h1>
+        <p>Cadastre seu carro para participar do encontro!</p>
+    </header>
+
+    <!-- Menu de navegação -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Voltar ao início</a></li>
+        </ul>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Formulário de inscrição -->
+        <section>
+            <h2>Dados do participante</h2>
+
+            <form id="formulario-inscricao">
+
+                <!-- Nome do participante -->
+                <label for="nome">Seu nome:</label>
+                <input type="text" id="nome" required>
+
+                <!-- Modelo do veículo -->
+                <label for="modelo">Modelo do carro:</label>
+                <input type="text" id="modelo" required>
+
+                <!-- Ano de fabricação -->
+                <label for="ano">Ano de fabricação:</label>
+                <input type="number" id="ano" min="1900" max="2026" required>
+
+                <!-- Tipo do veículo -->
+                <label for="tipo">Tipo do veículo:</label>
+                <select id="tipo" required>
+                    <option value="">Selecione</option>
+                    <option value="esportivo">Esportivo</option>
+                    <option value="comum">Comum</option>
+                </select>
+
+                <!-- Botão de verificação -->
+                <button type="submit">Verificar veículo</button>
+
+            </form>
+
+            <!-- Resultado da verificação -->
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p class="nome-rodape">Encontro Velozes e Elegantes</p>
+        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
+    </footer>
+
+    <!-- Arquivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

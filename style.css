@@ -1,0 +1,328 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(120deg, #080808, #300000, #080808);
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 3px solid #e00000;
+}
+
+header h1 {
+    font-size: 42px;
+    font-style: italic;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+/* Menu de navegação */
+nav {
+    background: linear-gradient(90deg, #111111, #1b1b1b, #111111);
+    padding: 18px 20px;
+    border-bottom: 2px solid #c90000;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: inline-block;
+    color: #eeeeee;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 10px 16px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff3030;
+    background-color: #292929;
+}
+
+nav a.link-inscricao {
+    background-color: #c90000;
+    color: white;
+    padding: 11px 20px;
+}
+
+nav a.link-inscricao:hover {
+    background-color: #ff2020;
+    color: white;
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+    height: 420px;
+    background-color: #101010;
+    background-image: url("imagens/banner-carros.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1250px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Seções do conteúdo */
+main section {
+    background-color: #171717;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+main section h2 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 15px;
+    border-left: 8px solid #e00000;
+    padding-left: 12px;
+}
+
+main section p {
+    color: #dddddd;
+    font-size: 17px;
+}
+
+/* Tabela de programação */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #c90000;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    background-color: #202020;
+}
+
+/* Galeria de carros */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.galeria img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center 65%;
+    border-radius: 8px;
+    border: 2px solid #333;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.03);
+    border-color: #e00000;
+}
+
+/* Formulário */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+form label {
+    font-weight: bold;
+    color: white;
+}
+
+form input,
+form select {
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 6px;
+    background-color: #252525;
+    color: white;
+    font-size: 16px;
+}
+
+form input:focus,
+form select:focus {
+    outline: 2px solid #e00000;
+}
+
+/* Botão de inscrição */
+form button {
+    background-color: #c90000;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #ff2020;
+}
+
+/* Resultado da inscrição */
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Rodapé */
+footer {
+    background: linear-gradient(90deg, #080808, #1c0000, #080808);
+    border-top: 2px solid #e00000;
+    text-align: center;
+    padding: 30px 20px;
+    color: #dddddd;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer .nome-rodape {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Botão voltar ao topo */
+.voltar-topo {
+    display: inline-block;
+    background-color: #c90000;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar-topo:hover {
+    background-color: #ff2020;
+}
+
+/* Responsividade */
+@media (max-width: 700px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 9px 12px;
+    }
+
+    .banner {
+        height: 230px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    main section {
+        padding: 15px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
+
+/* Botão de detalhes */
+#botao-detalhes {
+    background-color: #c90000;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+#botao-detalhes:hover {
+    background-color: #ff2020;
+}
+
+/* Informações adicionais */
+#detalhes-evento {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #252525;
+    border-left: 4px solid #e00000;
+    border-radius: 5px;
+}
