@@ -1,5 +1,5 @@
 
-/* Configurações gerais */
+/* Geral */
 * {
     margin: 0;
     padding: 0;
@@ -38,7 +38,7 @@ header p {
     color: #dddddd;
 }
 
-/* Menu de navegação */
+/* Navegação */
 nav {
     background: linear-gradient(90deg, #111111, #1b1b1b, #111111);
     padding: 18px 20px;
