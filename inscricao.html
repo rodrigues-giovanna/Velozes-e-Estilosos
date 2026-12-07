@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -10,6 +9,13 @@
 </head>
 
 <body>
+
+    <!-- Barra de acessibilidade -->
+    <div class="barra-acessibilidade" role="region" aria-label="Controles de acessibilidade">
+        <button type="button" id="btn-diminuir" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="btn-aumentar" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button type="button" id="btn-tema" aria-label="Alternar entre modo claro e escuro">🌙</button>
+    </div>
 
     <!-- Cabeçalho -->
     <header id="topo">
@@ -53,13 +59,24 @@
                     <option value="comum">Comum</option>
                 </select>
 
+                <!-- Veículo adaptado para PcD -->
+                <label for="adaptado">O veículo possui adaptações para motorista PcD?</label>
+                <select id="adaptado">
+                    <option value="nao">Não</option>
+                    <option value="sim">Sim (Comandos manuais, rampa, etc.)</option>
+                </select>
+
+                <!-- Recursos de acessibilidade -->
+                <label for="acessibilidade">Precisa de algum recurso de acessibilidade no evento? (Opcional)</label>
+                <input type="text" id="acessibilidade" placeholder="Ex: Vaga reservada próxima, intérprete de Libras...">
+
                 <!-- Botão de verificação -->
                 <button type="submit">Verificar veículo</button>
 
             </form>
 
-            <!-- Resultado da verificação -->
-            <div id="resultado"></div>
+            <!-- Resultado da verificação (aria-live avisa leitores de tela quando o texto mudar) -->
+            <div id="resultado" aria-live="polite"></div>
 
         </section>
 
