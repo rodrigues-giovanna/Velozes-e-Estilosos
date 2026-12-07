@@ -88,10 +88,12 @@ if (btnAumentar && btnDiminuir && btnTema) {
        
         // Acessibilidade
         // Troca o ícone entre Lua e Sol
-        if (document.body.classList.contains("dark-mode")) {
-            btnTema.textContent = "☀️";
-        } else {
+                if (document.body.classList.contains("light-mode")) {
             btnTema.textContent = "🌙";
+        } else {
+            btnTema.textContent = "☀️";
+        }
+
         }
     });
 
