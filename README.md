@@ -10,7 +10,7 @@ A página apresenta informações sobre o evento, sua programação, o percurso 
 
 Criar uma página simples e organizada para apresentar o evento e facilitar o acesso às informações para os participantes.
 
-## Tecnologias utilizadas
+## Tecnologias utilizadas 
 
 - HTML: estrutura das páginas.
 - CSS: aparência e organização do site.
